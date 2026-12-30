@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Universum</title>
+<link href="https://fonts.googleapis.com/css2?
+family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap"
+rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="stars"></canvas>
+<!-- PANTALLA 1: PORTADA -->
+<section id="portada" class="pantalla activa">
+<p class="enter-text" id="btn-comenzar">TOCA ENTER PARA COMENZAR</p>
+</section>
+<!-- PANTALLA 2: SISTEMA SOLAR -->
+<section id="universo" class="pantalla">
+<header class="top-bar">
+<div class="music-player">
+<button id="play-pause-btn" type="button" title="Pausar / Reproducir">♫</button>
+<div class="progress-wrapper">
+<input type="range" id="progress-bar" value="0" min="0" max="100" step="0.1">
+<div class="song-time">
+<span id="current-time">0:00</span> / <span id="duration">0:00</span>
+</div>
+</div>
+</div>
+<div class="days-counter">
+<div class="days-number">
+<span class="spark">+</span>
+<span id="dias-juntos">0</span>
+<span class="spark">+</span>
+</div>
+</div>
+<button id="open-letter-btn" class="letter-btn" type="button">
+<span>ver carta</span>
+<svg width="20" height="16" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1" y="1" width="22" height="18" rx="1"/>
+<path d="M1 2l11 9 11-9"/>
+</svg>
+</button>
+</header>
+<div class="solar-system-container">
+<div class="ring-outer-months">
+<span style="--angle: 0deg;">DICIEMBRE</span>
+<span style="--angle: 30deg;">ENERO</span>
+<span style="--angle: 60deg;">FEBRERO</span>
+<span style="--angle: 90deg;">MARZO</span>
+<span style="--angle: 120deg;">ABRIL</span>
+<span style="--angle: 150deg;">MAYO</span>
+<span style="--angle: 180deg;">JUNIO</span>
+<span style="--angle: 210deg;">JULIO</span>
+<span style="--angle: 240deg;">AGOSTO</span>
+<span style="--angle: 270deg;">SEPTIEMBRE</span>
+<span style="--angle: 300deg;">OCTUBRE</span>
+<span style="--angle: 330deg;">NOVIEMBRE</span>
+</div>
+<div class="sun"></div>
+<div class="orbit mercury-orbit"><div class="planet mercury"></div></div>
+<div class="orbit venus-orbit"><div class="planet venus"></div></div>
+<div class="orbit earth-orbit">
+<div class="planet earth">
+<div class="moon-orbit"><div class="moon"></div></div>
+</div>
+</div>
+<div class="orbit mars-orbit"><div class="planet mars"></div></div>
+<div class="orbit jupiter-orbit"><div class="planet jupiter"></div></div>
+<div class="orbit saturn-orbit"><div class="planet saturn"><div class="saturn-ring"></div></div></div>
+<div class="orbit uranus-orbit"><div class="planet uranus"><div class="uranus-ring"></div></div></div>
+<div class="orbit neptune-orbit"><div class="planet neptune"></div></div>
+</div>
+<aside class="moon-panel">
+<div class="moon-title">+ <span>LA LUNA HOY</span> +</div>
+<div class="moons-grid">
+<div class="moon-col">
+<div class="country">EN CUBA</div>
+<div class="moon-graphic" id="moon-cuba"></div>
+<div class="moon-phase" id="phase-cuba">Luna menguante</div><div class="moon-illum" id="illum-cuba">Iluminación: --%</div>
+</div>
+<div class="moon-divider"></div>
+<div class="moon-col">
+<div class="country">EN ESPAÑA</div>
+<div class="moon-graphic" id="moon-spain"></div>
+<div class="moon-phase" id="phase-spain">Luna menguante</div>
+<div class="moon-illum" id="illum-spain">Iluminación: --%</div>
+</div>
+</div>
+</aside>
+<audio id="bg-music" src="./verona.mp3" loop preload="auto"></audio>
+</section>
+<!-- MODAL DE LA CARTA -->
+<div id="letter-modal" class="modal">
+<div class="modal-content">
+<button id="close-letter-btn" class="close-btn" type="button" aria-label="Cerrar carta">&times;</button>
+<div class="letter-scroll">
+<div class="letter-body">
+<p class="letter-date">27/12/2026</p>
+<p>Hola bichitoooooo.</p>
+<p>Bueno, realmente lo mío no es hacer cartas jsjsj, pero tengo que ir guardando ideas para otras
+sorpresas ;).</p>
+<p>"Mmm… Verona, ¿qué te parece? Bueno, yo creo recordar (o tal vez recuerdo mal) que pertenecía a
+uno de los álbumes que menos te gustaba, pero no pude evitarlo; la canción me gustó, y me gustó para ti, o
+más bien para nosotros. No es que lo nuestro sea imposible bichito jsjsj, pero no es de las más sencillas… aun
+así I will risk everything just to feel the warmth and the voltage from your skin, y si este fuera mi último día
+en la Tierra, solo quisiera estar contigo.</p>
+<p>Uys, qué clichéee, cómo se puso Ana BUAJAJAJA. Pero bueno, tú sabes que las cosas las tengo que
+hacer diferentes, eso de mandarte la canción y ya, naaah.</p>
+<p>Pues espero que te haya gustado, y que aunque muy poquitas veces sea seca (porque yo nuncaaa soy
+seca) sepas que te amo. Y bueno, ahora viene la parte donde te digo "de aquí a la luna a pasitos de medusa",
+pero eso sería poner un límite y ya sabes, cuando algo tiende al infinito no hay límite que funcione. (Ayyy,
+¿viste? De nuevo se me fue un piropo, no, un piropaso, para que después me digas seca tú a mí, jum jum jum).
+</p>
+<p class="letter-sign">De tu pelusita para su bichito &lt;3</p>
+</div>
+</div>
+</div>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
